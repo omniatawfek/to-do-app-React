@@ -1,0 +1,145 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 450px;
+  max-width: 100%;
+}
+
+.logo {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.form {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.form input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form input[type="text"]:focus {
+  border-color: #007bff;
+}
+
+.form button {
+  margin-left: 8px;
+  padding: 8px 14px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #0056b3;
+}
+
+.list {
+  margin-top: 15px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f1f1;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+  word-break: break-word;
+}
+
+.task:hover {
+  background: #e9ecef;
+}
+
+.task-text {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete {
+  color: #ff4d6d;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete:hover {
+  color: #e60039;
+}
+
+.clear-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #dc3545;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background: #b52a37;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .form {
+    flex-direction: column;
+  }
+
+  .form input[type="text"],
+  .form button {
+    width: 100%;
+    margin: 5px 0;
+  }
+  .form input[type="text"] {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+}
