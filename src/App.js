@@ -1,9 +1,16 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "./style.css";
 
 export default function App() {
   const [input, setInput] = useState("");
-  const [tasks, setTasks] = useState([]);
+  const [tasks, setTasks] = useState(() => {
+    const myTask = localStorage.getItem("tasks");
+    return myTask ? JSON.parse(myTask) : [];
+  });
+  useEffect(
+    () => localStorage.setItem("tasks", JSON.stringify(tasks)),
+    [tasks]
+  );
   return (
     <div className="container">
       <Logo />
