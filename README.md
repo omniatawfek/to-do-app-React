@@ -29,12 +29,6 @@ Your data is safely stored in **Local Storage**, so nothing gets lost after refr
 
 ---
 
-## 🌐 Live Demo
-
-👉 **[Click here to take a look at the app!](https://lnxlk01k-3001.uks1.devtunnels.ms/)**
-
----
-
 ## ⚙️ Run Locally
 
 1. Clone the repository:
